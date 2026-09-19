@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/fishdark.gif" width="100%">
+<img src="./assets/fishdark.gif" width="420">
 
 
 # igor s antunes
@@ -74,7 +74,7 @@ A web application designed around shared routines and experiences for couples, b
 
 ### `> find_me`
 
-<div align="center">
+<div >
 
 <a href="https://www.linkedin.com/in/igor-s-antunes/">
   <img src="https://img.shields.io/badge/LinkedIn-0B3954?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
@@ -88,14 +88,17 @@ A web application designed around shared routines and experiences for couples, b
 
 <br>
 
+---
+
 <div align="center">
 
 <img src="./assets/fishlight.gif" width="280">
-
+<br>
 <sub>
 “Science isn't about why, it's about why not!”
 </sub>
 
+<br>
 <br>
 
 `~ keep exploring`
