@@ -2,7 +2,6 @@
 
 <img src="./assets/fishdark.gif" width="420">
 
-
 # igor s antunes
 
 `~/igor/workbench`
@@ -74,25 +73,19 @@ A web application designed around shared routines and experiences for couples, b
 
 ### `> find_me`
 
-<div >
+<div>
 
-<a href="https://www.linkedin.com/in/igor-s-antunes/">
-  <img src="https://img.shields.io/badge/LinkedIn-0B3954?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-
-<a href="mailto:santunesigor@gmail.com">
-  <img src="https://img.shields.io/badge/Email-087E8B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
+<a href="https://www.linkedin.com/in/igor-s-antunes/"><img src="https://img.shields.io/badge/LINKEDIN-0B3954?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a><a href="mailto:igorsantunes@outlook.com"><img src="https://img.shields.io/badge/EMAIL-087E8B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 </div>
 
-<br>
+</div>
 
 ---
 
 <div align="center">
 
-<img src="./assets/fishlight.gif" width="280">
+<img src="./assets/fishlight.gif" width="420">
 <br>
 <sub>
 “Science isn't about why, it's about why not!”
@@ -102,5 +95,4 @@ A web application designed around shared routines and experiences for couples, b
 <br>
 
 `~ keep exploring`
-
 </div>
