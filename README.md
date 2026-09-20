@@ -41,6 +41,12 @@ igor/
 
 ### `> projects`
 
+#### `nossoduo/`
+
+A web application designed around shared routines and experiences for couples, built as a complete product from the interface to the backend.
+
+→ [view website](https://nossoduo.com.br/)
+
 #### `leafcare/`
 
 Android application for supporting the identification of diseases and abnormalities in tobacco leaves using computer vision, with offline processing.
@@ -52,12 +58,6 @@ Android application for supporting the identification of diseases and abnormalit
 Machine learning project exploring flight delay prediction from real-world data.
 
 → [view project](https://github.com/santunesigor/flight-delay-ml)
-
-#### `nossoduo/`
-
-A web application designed around shared routines and experiences for couples, built as a complete product from the interface to the backend.
-
-→ website coming soon
 
 > More projects, university work and experiments are on the way...
 
